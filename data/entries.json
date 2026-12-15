@@ -5639,5 +5639,50 @@
       "cursor"
     ],
     "addedAt": "2026-12-14"
+  },
+  {
+    "slug": "jarvis-memory",
+    "name": "Jarvis",
+    "type": "mcp-server",
+    "category": "memory",
+    "description": "Jarvis (Dec 13; MIT, Python) is a local-first Markdown knowledge base with a stdio MCP server, read-only by default. Codex, Claude Code and Claude Desktop can save, search and recall the same notes and share context across assistants.",
+    "url": "https://github.com/sunnyhuihui/jarvis",
+    "repoUrl": "https://github.com/sunnyhuihui/jarvis",
+    "githubStars": 53,
+    "tags": [
+      "open-source",
+      "markdown",
+      "knowledge-base",
+      "local-first",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-15"
+  },
+  {
+    "slug": "browser-use-factory",
+    "name": "Factory (browser-use)",
+    "type": "agent-tool",
+    "category": "coding-agents",
+    "description": "browser-use's open-source Factory (Dec 14; MIT) runs Claude Code and Codex agents on your own Linux VMs. Workers build, get an independent review and open pull requests; steps needing a person wait as cards in a web app.",
+    "url": "https://github.com/browser-use/factory",
+    "repoUrl": "https://github.com/browser-use/factory",
+    "githubStars": 11,
+    "tags": [
+      "open-source",
+      "multi-agent",
+      "self-hosted",
+      "code-review",
+      "human-in-the-loop"
+    ],
+    "worksWith": [
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-15"
   }
 ]
