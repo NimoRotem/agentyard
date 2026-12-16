@@ -5684,5 +5684,70 @@
       "codex"
     ],
     "addedAt": "2026-12-15"
+  },
+  {
+    "slug": "contentful-optimization-mcp",
+    "name": "Contentful Optimization MCP",
+    "type": "mcp-server",
+    "category": "business",
+    "description": "Contentful's official Optimization MCP (Dec 15) connects Claude, ChatGPT, Cursor or Slack to Contentful Personalization. Using your Contentful permissions, assistants review goals, audiences and results, then draft audiences and experiments.",
+    "url": "https://www.contentful.com/blog/optimization-mcp/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "personalization",
+      "experiments",
+      "marketing"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "slug": "linkedin-ads-mcp",
+    "name": "LinkedIn Ads MCP (Speedwork Social)",
+    "type": "mcp-server",
+    "category": "business",
+    "description": "Speedwork Social's free LinkedIn Ads MCP (Dec 14) links Claude, ChatGPT, Claude Code and Cursor to LinkedIn ad accounts via LinkedIn sign-in. It reports on campaigns and edits budgets, bids, targeting and ads, with a preview before each change.",
+    "url": "https://speedworksocial.com/mcp-announcement/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "linkedin-ads",
+      "advertising",
+      "oauth"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "slug": "freefall",
+    "name": "Freefall",
+    "type": "agent-tool",
+    "category": "browser",
+    "description": "Freefall (Dec 15; MIT) is an open-source voice and screen agent for macOS 14+, billed as an alternative to OpenAI Skydive. You talk, it watches the screen and acts, using OpenAI, Anthropic, Gemini, OpenRouter or local models.",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "repoUrl": "https://github.com/walidboulanouar/freefall",
+    "githubStars": 6955,
+    "tags": [
+      "open-source",
+      "voice",
+      "computer-use",
+      "macos",
+      "screen-agent"
+    ],
+    "worksWith": [],
+    "addedAt": "2026-12-16"
   }
 ]
