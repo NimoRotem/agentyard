@@ -5749,5 +5749,53 @@
     ],
     "worksWith": [],
     "addedAt": "2026-12-16"
+  },
+  {
+    "slug": "decagon-mcp",
+    "name": "Decagon MCP",
+    "type": "mcp-server",
+    "category": "agent-infra",
+    "description": "Decagon's official MCP (Dec 16) lets teams build, test and iterate on Decagon agents inside Codex, Claude Code or other coding tools. Coding agents can edit AOPs, tools and guardrails, then run simulations, using the team's existing roles and sign-in.",
+    "url": "https://decagon.ai/blog/decagon-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "agent-building",
+      "simulations",
+      "decagon"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-17"
+  },
+  {
+    "slug": "deskdive",
+    "name": "DeskDive",
+    "type": "agent-tool",
+    "category": "browser",
+    "description": "DeskDive (Dec 15; MIT OR Apache-2.0, Rust) is a 16 MB open-source desktop agent for Linux, Windows and macOS. Its stdio MCP server lets Claude Code, Codex, Cursor and OpenCode see the screen and act, while destructive clicks stay behind a local confirm gate.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "repoUrl": "https://github.com/lymvista/DeskDive",
+    "githubStars": 1177,
+    "tags": [
+      "open-source",
+      "desktop-agent",
+      "computer-use",
+      "rust",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "opencode"
+    ],
+    "addedAt": "2026-12-17"
   }
 ]
