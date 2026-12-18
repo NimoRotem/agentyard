@@ -5797,5 +5797,51 @@
       "opencode"
     ],
     "addedAt": "2026-12-17"
+  },
+  {
+    "slug": "datadam-mcp",
+    "name": "DataDam MCP (DBeaver)",
+    "type": "mcp-server",
+    "category": "databases",
+    "description": "DataDam MCP by DBeaver (repo Dec 16) connects Claude, ChatGPT, Cursor, Codex and VS Code to the database connections you choose in DBeaver. One remote MCP endpoint at mcp.datadam.com uses Streamable HTTP with OAuth sign-in; needs DBeaver 26.3.1 or newer.",
+    "url": "https://github.com/dbeaver/datadam-mcp",
+    "repoUrl": "https://github.com/dbeaver/datadam-mcp",
+    "githubStars": 27,
+    "tags": [
+      "official",
+      "databases",
+      "dbeaver",
+      "hosted",
+      "oauth"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-12-18"
+  },
+  {
+    "slug": "arcgis-mcp",
+    "name": "ArcGIS MCP (Esri)",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Esri's MCP support, generally available Dec 17 for ArcGIS Location Platform and ArcGIS Enterprise, lets third-party AI agents use geocoding, routing, enrichment, maps, elevation and spatial analysis. Admins control which data and tools agents can reach.",
+    "url": "https://www.esri.com/about/newsroom/announcements/esri-brings-location-intelligence-to-ai-agents-with-mcp-support",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "geospatial",
+      "maps",
+      "location",
+      "arcgis"
+    ],
+    "worksWith": [
+      "any-mcp"
+    ],
+    "addedAt": "2026-12-18"
   }
 ]
