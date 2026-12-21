@@ -5843,5 +5843,74 @@
       "any-mcp"
     ],
     "addedAt": "2026-12-18"
+  },
+  {
+    "slug": "entire-mcp",
+    "name": "Entire MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Entire's official hosted MCP (Dec 18) lets Claude Code, Codex, Claude.ai and ChatGPT work with Trails, changes, review findings and gates, and read agent sessions behind commits. Agents can trace why code changed, hand off work and merge only after gates pass.",
+    "url": "https://entire.com/blog/introducing-the-entire-mcp-server",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "code-review",
+      "agent-sessions",
+      "oauth"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-21"
+  },
+  {
+    "slug": "spannercg",
+    "name": "SpannerCG",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Google's open-source Spanner code graph (announced Dec 18, MIT) indexes repos in Spanner and exposes code navigation and impact analysis over MCP to Claude Code, Antigravity and Codex. Google says agents used up to 50% fewer tokens on large multi-file repos.",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "repoUrl": "https://github.com/cloudspannerecosystem/spannercg",
+    "githubStars": 377,
+    "tags": [
+      "official",
+      "open-source",
+      "code-graph",
+      "google",
+      "spanner"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-21"
+  },
+  {
+    "slug": "bob",
+    "name": "Bob",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "Bob (v1.0 on Dec 20, MIT) is a 3D modeling, lighting and path-tracing engine for AI agents, shipped as one 1.15 MB file with no dependencies. Agents write short Bob scripts, read the checks it returns, and can call it through a bundled stdio MCP server.",
+    "url": "https://github.com/bndrwe/bob",
+    "repoUrl": "https://github.com/bndrwe/bob",
+    "githubStars": 2394,
+    "tags": [
+      "open-source",
+      "3d",
+      "cad",
+      "rendering",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-21"
   }
 ]
