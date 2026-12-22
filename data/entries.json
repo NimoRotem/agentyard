@@ -5912,5 +5912,50 @@
       "cursor"
     ],
     "addedAt": "2026-12-21"
+  },
+  {
+    "slug": "fedora-forgejo-mcp",
+    "name": "Fedora Forgejo MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Fedora's hosted Forgejo MCP became generally available on Dec 21. Compatible AI assistants can look up issues, summarize pull requests and read repository files on Fedora Forge over Streamable HTTP, using a read-only token in the Authorization header.",
+    "url": "https://communityblog.fedoraproject.org/fedora-forgejo-mcp-now-available/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "forgejo",
+      "fedora",
+      "git"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "opencode"
+    ],
+    "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "sysdig-cli-scanner-mcp",
+    "name": "Sysdig CLI Scanner MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Sysdig's CLI Scanner MCP Mode (Dec 21) lets Claude Code, Cursor and GitHub Copilot scan container images, explain policy failures and map fixes to the Dockerfile or dependency files. Rebuilds wait for approval, then a rescan compares before and after.",
+    "url": "https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "security",
+      "containers",
+      "vulnerabilities",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-22"
   }
 ]
