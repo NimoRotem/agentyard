@@ -4593,7 +4593,7 @@
     "name": "Dragonfly Cloud MCP",
     "type": "mcp-server",
     "category": "databases",
-    "description": "Dragonfly Cloud's official hosted MCP at api.dragonflydb.cloud/v1/mcp (OAuth or scoped API key; read-only by default) so Claude Code, Cursor and VS Code can inspect datastores and metrics, run read-only commands, and optionally manage stores, backups and networks.",
+    "description": "Dragonfly Cloud's official hosted MCP at api.dragonflydb.cloud/v1/mcp (OAuth or scoped API key; read-only by default) so Claude Code, Cursor and VS Code can inspect datastores and metrics, run read-only commands, and optionally manage stores and backups.",
     "url": "https://www.dragonflydb.io/docs/cloud/mcp",
     "repoUrl": null,
     "githubStars": null,
@@ -4639,7 +4639,7 @@
     "name": "Redis Cloud MCP",
     "type": "mcp-server",
     "category": "databases",
-    "description": "Redis's official hosted MCP at cloud.mcp.redis.io/mcp (API account and user keys) so Claude Code, Codex, Cursor and VS Code can manage Redis Cloud subscriptions, databases and Agent Memory stores; it does not read or write data inside databases (use Redis MCP for that).",
+    "description": "Redis's official hosted MCP at cloud.mcp.redis.io/mcp (API account and user keys) so Claude Code, Codex, Cursor and VS Code can manage Redis Cloud subscriptions, databases and Agent Memory stores; it does not read or write data inside databases.",
     "url": "https://redis.io/docs/latest/integrate/redis-mcp/remote-cloud-mcp/",
     "repoUrl": null,
     "githubStars": null,
@@ -4799,7 +4799,7 @@
     "name": "Google Workspace Official MCP",
     "type": "mcp-server",
     "category": "productivity",
-    "description": "Google's official hosted Workspace MCP servers (GA Nov 24; OAuth via a Cloud project or personal-mode setup) so Claude, Antigravity and other MCP clients can read and act in Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks and Classroom, plus Universal Search at workspacemcp.googleapis.com.",
+    "description": "Google's official hosted Workspace MCP servers (GA Nov 24; OAuth) so Claude, Antigravity and other MCP clients can read and act in Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks and Classroom, plus Universal Search at workspacemcp.googleapis.com.",
     "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
     "repoUrl": null,
     "githubStars": null,
@@ -4961,7 +4961,7 @@
     "name": "Yarkr",
     "type": "mcp-server",
     "category": "mcp-tooling",
-    "description": "Yarkr's official hosted MCP (OAuth; per-org URL such as api.yarkr.com/functions/v1/api/mcp/o/{org}, listed Nov 28) so Claude Code, Cursor and other agents can search and fetch versioned skills, agents and MCP configs from GitHub-backed arks. Public packages work without sign-in; changes still go through GitHub pull requests.",
+    "description": "Yarkr's hosted MCP (OAuth; per-org URL, listed Nov 28) lets Claude Code, Cursor and other agents search and fetch versioned skills, agents and MCP configs from GitHub-backed arks. Public packages need no sign-in; changes still go through GitHub pull requests.",
     "url": "https://yarkr.com/docs/connect-over-mcp",
     "repoUrl": null,
     "githubStars": null,
@@ -4984,7 +4984,7 @@
     "name": "PagerDuty MCP",
     "type": "mcp-server",
     "category": "observability",
-    "description": "PagerDuty's official hosted MCP at mcp.pagerduty.com (OAuth 2.1 / CIMD; EU endpoint available; GA Nov 23) so Claude Code, Codex, Cursor and VS Code can list and triage incidents, check who is on call, and work with services and escalation policies. Access is plan-dependent; the older local pagerduty-mcp-server is deprecated.",
+    "description": "PagerDuty's official hosted MCP at mcp.pagerduty.com (OAuth 2.1 / CIMD; EU endpoint; GA Nov 23) so Claude Code, Codex, Cursor and VS Code can triage incidents, check who is on call, and work with services and escalation policies. Access is plan-dependent.",
     "url": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
     "repoUrl": null,
     "githubStars": null,
@@ -5009,7 +5009,7 @@
     "name": "SessionGraph",
     "type": "agent-tool",
     "category": "agent-infra",
-    "description": "Local-first desktop app (Show HN Nov 27) that indexes coding-agent history from Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and many other harnesses, visualizes sessions in a graph, and exposes a local MCP search tool plus REST API. History stays on your machine; no account required.",
+    "description": "Local-first desktop app (Show HN Nov 27) that indexes coding-agent history from Claude Code, Codex, Cursor, Gemini CLI, OpenClaw and Hermes, visualizes sessions as a graph, and exposes a local MCP search tool plus REST API. No account required.",
     "url": "https://sessiongraph.ai/",
     "repoUrl": "https://github.com/arvindell/sessiongraph",
     "githubStars": 73,
@@ -5089,7 +5089,7 @@
     "name": "Fivetran MCP",
     "type": "mcp-server",
     "category": "databases",
-    "description": "Fivetran's official hosted remote MCP at api.fivetran.com/mcp (OAuth; public preview as of Dec 1, free on every plan including trials) so Claude, Claude Code, Cursor, Codex and VS Code can create connections, monitor syncs and trigger pipeline runs. An account admin must enable it first; a local MCP remains available for API-key automation.",
+    "description": "Fivetran's hosted remote MCP at api.fivetran.com/mcp (OAuth; public preview Dec 1, free on every plan) lets Claude, Claude Code, Cursor, Codex and VS Code create connections, monitor syncs and trigger pipeline runs. An admin must enable it first.",
     "url": "https://fivetran.com/docs/mcp-server",
     "repoUrl": null,
     "githubStars": null,
@@ -5113,7 +5113,7 @@
     "name": "Arduino Cloud MCP",
     "type": "mcp-server",
     "category": "cloud",
-    "description": "Arduino's official hosted Cloud MCP at api2.arduino.cc/mcp (OAuth; public preview as of Dec 1) so Claude Code, Codex and other remote MCP clients can configure IoT Things, dashboards, devices and sensor data in an Arduino Cloud account. The agent prepares Cloud configuration; you still flash firmware to the hardware yourself.",
+    "description": "Arduino's hosted Cloud MCP at api2.arduino.cc/mcp (OAuth; public preview Dec 1) lets Claude Code, Codex and other remote MCP clients configure IoT Things, dashboards, devices and sensor data in Arduino Cloud. You still flash firmware to the hardware yourself.",
     "url": "https://docs.arduino.cc/arduino-cloud/developer-tools/mcp-installation",
     "repoUrl": null,
     "githubStars": null,
@@ -5135,7 +5135,7 @@
     "name": "AWS Context",
     "type": "mcp-server",
     "category": "memory",
-    "description": "AWS Context, generally available as of Dec 1, builds a governed context graph over your data and documents and exposes a hosted MCP at context-mcp.<region>.api.aws/mcp so Claude Code, Kiro and other agents can search, traverse and query shared business knowledge. GA in us-east-1, us-west-2 and eu-west-1; creating and storing graphs for eligible first-party AWS data sources has no extra charge.",
+    "description": "AWS Context (GA Dec 1) builds a governed context graph over your data and documents and exposes a hosted MCP at context-mcp.<region>.api.aws/mcp so Claude Code, Kiro and other agents can query shared business knowledge. GA in us-east-1, us-west-2, eu-west-1.",
     "url": "https://aws.amazon.com/data/context",
     "repoUrl": null,
     "githubStars": null,
@@ -5156,7 +5156,7 @@
     "name": "ngrok MCP Gateway",
     "type": "mcp-server",
     "category": "mcp-tooling",
-    "description": "ngrok's official MCP Gateway (launched Dec 1) at mcp.ngrok.ai sits in front of your MCP servers: agents use one URL and the same AI Gateway access key, with per-key tool allowlists, upstream credentials kept on the gateway, optional tool search, and every call recorded in Activity. Available on every AI Gateway account; distinct from the existing ngrok MCP for managing tunnels.",
+    "description": "ngrok's MCP Gateway (Dec 1) at mcp.ngrok.ai sits in front of your MCP servers: agents use one URL and the same AI Gateway access key, with per-key tool allowlists, credentials kept on the gateway, and every call recorded. Separate from ngrok's MCP for tunnels.",
     "url": "https://ngrok.com/changelog/ai-gateway-mcp-gateway",
     "repoUrl": null,
     "githubStars": null,
@@ -5177,7 +5177,7 @@
     "name": "Nightshift",
     "type": "agent-tool",
     "category": "workflows",
-    "description": "Local-first MIT plugin for Claude Code, Codex and Cursor that turns an approved plan into a durable punch list, runs one item at a time with budgets and a clock-out gate, and leaves per-item receipts with evidence, cost and open work. No separate server or API key; install from the GitHub marketplace.",
+    "description": "Local-first MIT plugin for Claude Code, Codex and Cursor that turns an approved plan into a punch list, runs one item at a time with budgets and a clock-out gate, and leaves per-item receipts with evidence, cost and open work. No separate server or API key.",
     "url": "https://nightshift.orwamahmoud.com",
     "repoUrl": "https://github.com/orwa-mahmoud/nightshift",
     "githubStars": 634,
@@ -5199,7 +5199,7 @@
     "name": "ProxyEmpire MCP",
     "type": "mcp-server",
     "category": "agent-infra",
-    "description": "ProxyEmpire's official hosted MCP at panel.proxyempire.io/mcp (OAuth in Claude, ChatGPT and Cursor; a personal access token for Claude Code; launched Dec 2, free on every plan and read-only). Agents can check bandwidth and live coverage, generate up to 100 proxy strings, and diagnose 407 errors via 13 tools.",
+    "description": "ProxyEmpire's hosted MCP at panel.proxyempire.io/mcp (OAuth, or a personal access token for Claude Code; Dec 2, free and read-only). Agents can check bandwidth and live coverage, generate up to 100 proxy strings, and diagnose 407 errors via 13 tools.",
     "url": "https://proxyempire.io/mcp-server/",
     "repoUrl": null,
     "githubStars": null,
@@ -5270,7 +5270,7 @@
     "name": "kray",
     "type": "agent-tool",
     "category": "cloud",
-    "description": "Groundcover's open-source Apache 2.0 read-only Kubernetes CLI and local MCP (kray serve) for Claude Code, Cursor and Codex. It surfaces likely causes first, redacts secret values, and blocks mutating commands; agents can also use it from the shell in place of kubectl get, describe, logs, events and top.",
+    "description": "Groundcover's Apache 2.0 read-only Kubernetes CLI and local MCP (kray serve) for Claude Code, Cursor and Codex. It surfaces likely causes first, redacts secrets and blocks mutating commands; agents can also use it from the shell in place of kubectl.",
     "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
     "repoUrl": "https://github.com/groundcover-com/kray",
     "githubStars": 1,
@@ -5294,7 +5294,7 @@
     "name": "PocketHost MCP",
     "type": "mcp-server",
     "category": "cloud",
-    "description": "PocketHost's official hosted MCP at mcp.pockethost.io/mcp (launched Dec 5) so any MCP client can list, create, copy, power and configure PocketBase instances after you sign in and grant access (full, instances, instances:read, or account). Secret values stay hidden; deleting an instance requires its subdomain as confirmation.",
+    "description": "PocketHost's hosted MCP at mcp.pockethost.io/mcp (Dec 5) lets any MCP client list, create, copy, power and configure PocketBase instances after you sign in and grant access (full, instances, instances:read or account). Secret values stay hidden.",
     "url": "https://pockethost.io/blog/mcp-server",
     "repoUrl": null,
     "githubStars": null,
@@ -5315,7 +5315,7 @@
     "name": "Fern MCP Generator",
     "type": "agent-tool",
     "category": "mcp-tooling",
-    "description": "Fern's generally available MCP generator (as of Dec 3): one fern generate turns an OpenAPI spec into a hosted MCP server on your fernmcp.dev subdomain or custom domain, with toolsets, schema trimming and analytics, for Claude Code, Cursor, VS Code and other MCP clients.",
+    "description": "Fern's generally available MCP generator (as of Dec 3): one fern generate turns an OpenAPI spec into a hosted MCP server on your fernmcp.dev subdomain or custom domain, with toolsets, schema trimming and analytics, for Claude Code, Cursor and other clients.",
     "url": "https://buildwithfern.com/post/mcp-generator",
     "repoUrl": null,
     "githubStars": null,
@@ -5338,7 +5338,7 @@
     "name": "Ultralytics MCP",
     "type": "mcp-server",
     "category": "cloud",
-    "description": "Ultralytics' official hosted MCP at platform.ultralytics.com/mcp (Streamable HTTP + OAuth; docs/blog Dec 7) so Claude, ChatGPT, Codex, Cursor, VS Code and Gemini CLI can inspect projects and datasets, label data, train, export and deploy Ultralytics YOLO models with only the permissions you grant at sign-in.",
+    "description": "Ultralytics' hosted MCP at platform.ultralytics.com/mcp (OAuth; Dec 7) lets Claude, ChatGPT, Codex, Cursor, VS Code and Gemini CLI inspect datasets, label data, train, export and deploy Ultralytics YOLO models with only the permissions you grant.",
     "url": "https://www.ultralytics.com/blog/mcp-server-claude-ultralytics",
     "repoUrl": null,
     "githubStars": null,
@@ -5364,7 +5364,7 @@
     "name": "Medusa Docs MCP",
     "type": "mcp-server",
     "category": "dev-tools",
-    "description": "Medusa's free public Docs MCP at docs.medusajs.com/mcp (announced Dec 7; no account or auth) so Claude Code, Cursor, Codex, VS Code and other MCP clients can search current Medusa docs and pull curated upgrade, custom-data, payment, fulfillment and migration guides instead of mixing v1/v2 APIs.",
+    "description": "Medusa's free public Docs MCP at docs.medusajs.com/mcp (Dec 7; no auth) lets Claude Code, Cursor, Codex, VS Code and other MCP clients search current Medusa docs and pull upgrade, payment and migration guides instead of mixing v1/v2 APIs.",
     "url": "https://medusajs.com/blog/announcing-public-free-docs-mcp",
     "repoUrl": null,
     "githubStars": null,
@@ -5531,7 +5531,7 @@
     "description": "Hosted Chrome for staging checks. Coding agents can inspect an authorized staging page, retain tabs across sessions and share the live browser with its owner.",
     "url": "https://staticbox.co/staging?ref=agentyard_browser",
     "repoUrl": "https://github.com/staticbox-co/staticbox",
-    "githubStars": 0,
+    "githubStars": 2,
     "tags": [
       "chrome",
       "browser-testing",
@@ -5544,6 +5544,441 @@
       "codex",
       "cursor"
     ],
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "argos-storybook-mcp",
+    "name": "Argos Storybook MCP",
+    "type": "mcp-server",
+    "category": "design",
+    "description": "Argos (announced Dec 9) serves a Storybook MCP at /mcp on every Storybook it deploys, so Claude Code, Codex and other MCP clients can read your components, props and stories from the components manifest before writing UI.",
+    "url": "https://argos-ci.com/changelog/2026-12-09-storybook-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "storybook",
+      "design-system",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "slug": "maiyulao-cad",
+    "name": "Maiyulao CAD",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Maiyulao CAD (repo created Dec 9; MIT, pure Rust) is a DWG/DXF engine and MCP server plus CLI that lets Claude Code, Cursor and Codex view CAD drawings, build BOMs, review drawings and export PDF/SVG without AutoCAD.",
+    "url": "https://github.com/daugf2527/maiyulao-cad",
+    "repoUrl": "https://github.com/daugf2527/maiyulao-cad",
+    "githubStars": 37,
+    "tags": [
+      "open-source",
+      "cad",
+      "dwg",
+      "dxf",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "slug": "realagent",
+    "name": "realagent (Real Cloud Android)",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "realagent (repo created Dec 9; Apache-2.0), the open-sourced core of Real Cloud Android runtime, is a local MCP server that lets Claude Code drive a real Android phone over adb: open apps, read the screen, tap, swipe and type.",
+    "url": "https://github.com/acgfbr/realcloud-android",
+    "repoUrl": "https://github.com/acgfbr/realcloud-android",
+    "githubStars": 8,
+    "tags": [
+      "open-source",
+      "mobile",
+      "android",
+      "adb",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "slug": "geminidock",
+    "name": "GeminiDock",
+    "type": "mcp-server",
+    "category": "coding-agents",
+    "description": "GeminiDock (Dec 12; MIT) is a local CLI and stdio MCP server for Apple Silicon Macs on macOS 15+ that drives the signed-in Gemini.app Task mode in the background, so Codex, Claude Code and Cursor can hand it coding or research tasks and collect result.md.",
+    "url": "https://github.com/hejingzhouai/geminidock",
+    "repoUrl": "https://github.com/hejingzhouai/geminidock",
+    "githubStars": 687,
+    "tags": [
+      "open-source",
+      "macos",
+      "gemini",
+      "subagent",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "openclaw"
+    ],
+    "addedAt": "2026-12-14"
+  },
+  {
+    "slug": "api-shadow",
+    "name": "api-shadow",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "api-shadow (Dec 12; MIT, Python) records real HTTP traffic through a reverse proxy, learns which response fields are noise, then replays requests against a rewritten API and reports every real difference. It exits non-zero on any diff and ships an MCP server.",
+    "url": "https://github.com/Mehdi-charfi/api-shadow",
+    "repoUrl": "https://github.com/Mehdi-charfi/api-shadow",
+    "githubStars": 11,
+    "tags": [
+      "open-source",
+      "api",
+      "testing",
+      "migration",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-14"
+  },
+  {
+    "slug": "jarvis-memory",
+    "name": "Jarvis",
+    "type": "mcp-server",
+    "category": "memory",
+    "description": "Jarvis (Dec 13; MIT, Python) is a local-first Markdown knowledge base with a stdio MCP server, read-only by default. Codex, Claude Code and Claude Desktop can save, search and recall the same notes and share context across assistants.",
+    "url": "https://github.com/sunnyhuihui/jarvis",
+    "repoUrl": "https://github.com/sunnyhuihui/jarvis",
+    "githubStars": 53,
+    "tags": [
+      "open-source",
+      "markdown",
+      "knowledge-base",
+      "local-first",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-15"
+  },
+  {
+    "slug": "browser-use-factory",
+    "name": "Factory (browser-use)",
+    "type": "agent-tool",
+    "category": "coding-agents",
+    "description": "browser-use's open-source Factory (Dec 14; MIT) runs Claude Code and Codex agents on your own Linux VMs. Workers build, get an independent review and open pull requests; steps needing a person wait as cards in a web app.",
+    "url": "https://github.com/browser-use/factory",
+    "repoUrl": "https://github.com/browser-use/factory",
+    "githubStars": 11,
+    "tags": [
+      "open-source",
+      "multi-agent",
+      "self-hosted",
+      "code-review",
+      "human-in-the-loop"
+    ],
+    "worksWith": [
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-15"
+  },
+  {
+    "slug": "contentful-optimization-mcp",
+    "name": "Contentful Optimization MCP",
+    "type": "mcp-server",
+    "category": "business",
+    "description": "Contentful's official Optimization MCP (Dec 15) connects Claude, ChatGPT, Cursor or Slack to Contentful Personalization. Using your Contentful permissions, assistants review goals, audiences and results, then draft audiences and experiments.",
+    "url": "https://www.contentful.com/blog/optimization-mcp/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "personalization",
+      "experiments",
+      "marketing"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "slug": "linkedin-ads-mcp",
+    "name": "LinkedIn Ads MCP (Speedwork Social)",
+    "type": "mcp-server",
+    "category": "business",
+    "description": "Speedwork Social's free LinkedIn Ads MCP (Dec 14) links Claude, ChatGPT, Claude Code and Cursor to LinkedIn ad accounts via LinkedIn sign-in. It reports on campaigns and edits budgets, bids, targeting and ads, with a preview before each change.",
+    "url": "https://speedworksocial.com/mcp-announcement/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "linkedin-ads",
+      "advertising",
+      "oauth"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "slug": "freefall",
+    "name": "Freefall",
+    "type": "agent-tool",
+    "category": "browser",
+    "description": "Freefall (Dec 15; MIT) is an open-source voice and screen agent for macOS 14+, billed as an alternative to OpenAI Skydive. You talk, it watches the screen and acts, using OpenAI, Anthropic, Gemini, OpenRouter or local models.",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "repoUrl": "https://github.com/walidboulanouar/freefall",
+    "githubStars": 6955,
+    "tags": [
+      "open-source",
+      "voice",
+      "computer-use",
+      "macos",
+      "screen-agent"
+    ],
+    "worksWith": [],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "slug": "decagon-mcp",
+    "name": "Decagon MCP",
+    "type": "mcp-server",
+    "category": "agent-infra",
+    "description": "Decagon's official MCP (Dec 16) lets teams build, test and iterate on Decagon agents inside Codex, Claude Code or other coding tools. Coding agents can edit AOPs, tools and guardrails, then run simulations, using the team's existing roles and sign-in.",
+    "url": "https://decagon.ai/blog/decagon-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "agent-building",
+      "simulations",
+      "decagon"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-17"
+  },
+  {
+    "slug": "deskdive",
+    "name": "DeskDive",
+    "type": "agent-tool",
+    "category": "browser",
+    "description": "DeskDive (Dec 15; MIT OR Apache-2.0, Rust) is a 16 MB open-source desktop agent for Linux, Windows and macOS. Its stdio MCP server lets Claude Code, Codex, Cursor and OpenCode see the screen and act, while destructive clicks stay behind a local confirm gate.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "repoUrl": "https://github.com/lymvista/DeskDive",
+    "githubStars": 1177,
+    "tags": [
+      "open-source",
+      "desktop-agent",
+      "computer-use",
+      "rust",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "opencode"
+    ],
+    "addedAt": "2026-12-17"
+  },
+  {
+    "slug": "datadam-mcp",
+    "name": "DataDam MCP (DBeaver)",
+    "type": "mcp-server",
+    "category": "databases",
+    "description": "DataDam MCP by DBeaver (repo Dec 16) connects Claude, ChatGPT, Cursor, Codex and VS Code to the database connections you choose in DBeaver. One remote MCP endpoint at mcp.datadam.com uses Streamable HTTP with OAuth sign-in; needs DBeaver 26.3.1 or newer.",
+    "url": "https://github.com/dbeaver/datadam-mcp",
+    "repoUrl": "https://github.com/dbeaver/datadam-mcp",
+    "githubStars": 27,
+    "tags": [
+      "official",
+      "databases",
+      "dbeaver",
+      "hosted",
+      "oauth"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-12-18"
+  },
+  {
+    "slug": "arcgis-mcp",
+    "name": "ArcGIS MCP (Esri)",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Esri's MCP support, generally available Dec 17 for ArcGIS Location Platform and ArcGIS Enterprise, lets third-party AI agents use geocoding, routing, enrichment, maps, elevation and spatial analysis. Admins control which data and tools agents can reach.",
+    "url": "https://www.esri.com/about/newsroom/announcements/esri-brings-location-intelligence-to-ai-agents-with-mcp-support",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "geospatial",
+      "maps",
+      "location",
+      "arcgis"
+    ],
+    "worksWith": [
+      "any-mcp"
+    ],
+    "addedAt": "2026-12-18"
+  },
+  {
+    "slug": "entire-mcp",
+    "name": "Entire MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Entire's official hosted MCP (Dec 18) lets Claude Code, Codex, Claude.ai and ChatGPT work with Trails, changes, review findings and gates, and read agent sessions behind commits. Agents can trace why code changed, hand off work and merge only after gates pass.",
+    "url": "https://entire.com/blog/introducing-the-entire-mcp-server",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "code-review",
+      "agent-sessions",
+      "oauth"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-21"
+  },
+  {
+    "slug": "spannercg",
+    "name": "SpannerCG",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Google's open-source Spanner code graph (announced Dec 18, MIT) indexes repos in Spanner and exposes code navigation and impact analysis over MCP to Claude Code, Antigravity and Codex. Google says agents used up to 50% fewer tokens on large multi-file repos.",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "repoUrl": "https://github.com/cloudspannerecosystem/spannercg",
+    "githubStars": 377,
+    "tags": [
+      "official",
+      "open-source",
+      "code-graph",
+      "google",
+      "spanner"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-21"
+  },
+  {
+    "slug": "bob",
+    "name": "Bob",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "Bob (v1.0 on Dec 20, MIT) is a 3D modeling, lighting and path-tracing engine for AI agents, shipped as one 1.15 MB file with no dependencies. Agents write short Bob scripts, read the checks it returns, and can call it through a bundled stdio MCP server.",
+    "url": "https://github.com/bndrwe/bob",
+    "repoUrl": "https://github.com/bndrwe/bob",
+    "githubStars": 2394,
+    "tags": [
+      "open-source",
+      "3d",
+      "cad",
+      "rendering",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-21"
+  },
+  {
+    "slug": "fedora-forgejo-mcp",
+    "name": "Fedora Forgejo MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Fedora's hosted Forgejo MCP became generally available on Dec 21. Compatible AI assistants can look up issues, summarize pull requests and read repository files on Fedora Forge over Streamable HTTP, using a read-only token in the Authorization header.",
+    "url": "https://communityblog.fedoraproject.org/fedora-forgejo-mcp-now-available/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "forgejo",
+      "fedora",
+      "git"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "opencode"
+    ],
+    "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "sysdig-cli-scanner-mcp",
+    "name": "Sysdig CLI Scanner MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Sysdig's CLI Scanner MCP Mode (Dec 21) lets Claude Code, Cursor and GitHub Copilot scan container images, explain policy failures and map fixes to the Dockerfile or dependency files. Rebuilds wait for approval, then a rescan compares before and after.",
+    "url": "https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "security",
+      "containers",
+      "vulnerabilities",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-22"
   }
 ]
